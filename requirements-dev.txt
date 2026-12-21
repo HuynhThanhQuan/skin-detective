@@ -8,5 +8,5 @@ ruff==0.7.0
 # API runtime + dev
 fastapi==0.115.4
 uvicorn[standard]==0.32.0
-python-multipart==0.0.12
+python-multipart==0.0.31
 httpx==0.27.2
